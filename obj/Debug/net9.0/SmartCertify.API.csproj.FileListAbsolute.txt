@@ -1,0 +1,219 @@
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\appsettings.Development.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\appsettings.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.staticwebassets.endpoints.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.exe
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.deps.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.runtimeconfig.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.pdb
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Application.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Domain.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Infrastructure.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Application.pdb
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Domain.pdb
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Infrastructure.pdb
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.csproj.AssemblyReference.cache
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.AssemblyInfoInputs.cache
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.AssemblyInfo.cs
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.csproj.CoreCompileInputs.cache
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.MvcApplicationPartsAssemblyInfo.cs
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.MvcApplicationPartsAssemblyInfo.cache
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\scopedcss\bundle\SmartCertify.API.styles.css
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.build.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.development.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.SmartCertify.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.SmartCertify.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.pack.json
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCer.1B4102D5.Up2Date
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\refint\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.pdb
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.genruntimeconfig.cache
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\ref\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Azure.Core.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Azure.Identity.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.ClientModel.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Memory.Data.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Text.Json.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Scalar.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Namotion.Reflection.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.Annotations.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.NewtonsoftJson.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.Yaml.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Annotations.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Core.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Core.Yaml.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Generation.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Generation.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\YamlDotNet.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.csproj.AssemblyReference.cache
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.AssemblyInfoInputs.cache
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.AssemblyInfo.cs
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.csproj.CoreCompileInputs.cache
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.MvcApplicationPartsAssemblyInfo.cs
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.MvcApplicationPartsAssemblyInfo.cache
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\refint\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.pdb
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\appsettings.Development.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\appsettings.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.staticwebassets.endpoints.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.exe
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.deps.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.runtimeconfig.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.API.pdb
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\AutoMapper.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Azure.Core.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Azure.Identity.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Namotion.Reflection.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.Annotations.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.NewtonsoftJson.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NJsonSchema.Yaml.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Annotations.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Core.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Core.Yaml.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Generation.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\NSwag.Generation.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\Scalar.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.ClientModel.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Memory.Data.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Text.Json.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\YamlDotNet.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Application.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Domain.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Infrastructure.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Application.pdb
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Domain.pdb
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\SmartCertify.Infrastructure.pdb
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\scopedcss\bundle\SmartCertify.API.styles.css
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.build.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.development.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.SmartCertify.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.SmartCertify.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SmartCertify.API.props
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.pack.json
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCer.1B4102D5.Up2Date
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\SmartCertify.API.genruntimeconfig.cache
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\obj\Debug\net9.0\ref\SmartCertify.API.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\FluentValidation.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\FluentValidation.AspNetCore.dll
+C:\NCPL\Programs\TripArc Assessment\Full Stack Projects\SmartCertify.API\SmartCertify.API\bin\Debug\net9.0\FluentValidation.DependencyInjectionExtensions.dll
